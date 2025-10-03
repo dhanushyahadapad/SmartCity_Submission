@@ -1,0 +1,5 @@
+## Learning goals
+
+1. By using Backend study of API and EndPoints
+2. Study of git cammands and GitHub
+3. setting up Dev Environment 
